@@ -1,6 +1,6 @@
 {
   "name": "@martinstf/ngx-commander-sidebar",
-  "version": "0.0.72",
+  "version": "0.0.73",
   "author": {
     "name": "Martin Stefanovic",
     "email": "martinstfnvc@gmail.com"
@@ -10,8 +10,8 @@
     "url": "https://github.com/martinstefanovic/ngx-commander.git"
   },
   "peerDependencies": {
-    "@angular/common": "^16.1.0",
-    "@angular/core": "^16.1.0"
+    "@angular/common": ">=16.1.0 <22.0.0",
+    "@angular/core": ">=16.1.0 <22.0.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"
